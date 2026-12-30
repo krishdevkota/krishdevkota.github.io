@@ -1,4 +1,4 @@
-
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c2af455e-2e30-4aef-b5ec-566e87028916" />
 
 <html lang="en">
 <head>
@@ -248,3 +248,8 @@ bazora-logo.png
     border-radius: 50%;
     box-shadow: 0 0 40px #b04cff;
 }
+
+gtag('js',new Data());
+gtag('config','!G-NJ48H9CHQ9')
+</script>
+
