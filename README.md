@@ -1,1 +1,0 @@
-# krishdevkota.github.io
